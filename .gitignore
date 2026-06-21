@@ -1,0 +1,4 @@
+core.*
+.godot/
+/huawei
+*.import
